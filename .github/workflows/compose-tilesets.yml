@@ -142,7 +142,7 @@ jobs:
           test -x tools/format/json_formatter.cgi
 
       - name: Install dependencies
-        uses: awalsh128/cache-apt-pkgs-action@553a35bb8ebd9fcabcb1c9451aa4c98e1b4ca8a9 # v1
+        uses: awalsh128/cache-apt-pkgs-action@54581a8d1a80cd2e5c3a14980b06d1d12531a9a0 # v2.0.1
         with:
           packages: python3 python3-pip libvips42
       - run: pip install pyvips
