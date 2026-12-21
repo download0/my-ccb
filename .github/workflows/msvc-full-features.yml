@@ -92,7 +92,7 @@ jobs:
         name: translations
 
     - name: Setup msys2
-      uses: msys2/setup-msys2@ec48f7c5447b3140e2b088413ae3a55687bccb6e # v2
+      uses: msys2/setup-msys2@44f5200f40cc9c28b5d3fdc83540783f92d61f5e # v2
       with:
         msystem: mingw64
         install: >-
@@ -109,13 +109,13 @@ jobs:
       shell: cmd
 
     - name: Install stable CMake
-      uses: lukka/get-cmake@a89e43e22a96abafcd7a62db652a65ecd33052c9 # latest
+      uses: lukka/get-cmake@a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4 # latest
       with:
         # 4.0.0 has issues compiling old packages
         cmakeVersion: 3.31.6
 
     - name: Install vcpkg
-      uses: lukka/run-vcpkg@b1a0dd252f06b9e25b3c022a9a03bd7a427fb6a2 # v11.6
+      uses: lukka/run-vcpkg@c44e6faf1a63061f4191a7cca2814d3873963165 # v11.7
       id: runvcpkg
       with:
         vcpkgDirectory: '${{ github.workspace }}/../b/vcpkg'
